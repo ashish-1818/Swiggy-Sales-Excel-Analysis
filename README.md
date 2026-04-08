@@ -31,7 +31,7 @@ This project analyzes Swiggy sales data using Microsoft Excel to extract busines
 
 ## 📸 Dashboard Preview
 
-![Dashboard](dashboard.png)
+https://github.com/ashish-1818/Swiggy-Sales-Excel-Analysis/blob/main/Swiggy%20Dashboard.png
 
 ## 🚀 Skills Demonstrated
 
