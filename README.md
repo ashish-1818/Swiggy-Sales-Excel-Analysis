@@ -27,7 +27,7 @@ This project analyzes Swiggy sales data using Microsoft Excel to extract busines
 ## 📂 Files Included
 
 * Realworld_Swiggy_Sales_Analysis.xlsx
-* dashboard.png (Add screenshot here)
+* Dashboard screenshot 
 
 ## 📸 Dashboard Preview
 
